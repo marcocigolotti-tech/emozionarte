@@ -1,2 +1,2 @@
-# emozionarte
-EmozionArte – Il museo magico delle emozioni. Avventura interattiva tra arte, creatività ed emozioni. Professor Cigolotti – Cigo Studio.
+# EmozionArte – Il museo delle emozioni
+Professor Cigolotti – Cigo Studio. Aprire index.html in Chrome o Edge. Per GitHub Pages caricare index.html e assets nella radice del repository e attivare Pages dal branch main. Le stelle durano per la sessione. Le riproduzioni sono fornite dal docente: verificare i diritti prima della pubblicazione pubblica. Il sorteggio segreto richiede che gli altri si girino. La sintesi vocale dipende dal browser.
